@@ -2,6 +2,7 @@
   <configuration default="false" name="ACBBlogApp_Ai" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
     <option name="ACTIVE_PROFILES" value="Ai" />
     <module name="acb-blog" />
+    <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
     <option name="SPRING_BOOT_MAIN_CLASS" value="com.alexbalmus.acbblog.webapp.ACBBlogApp" />
     <option name="WORKING_DIRECTORY" value="file://$MODULE_WORKING_DIR$" />
     <method v="2">
